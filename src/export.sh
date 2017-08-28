@@ -22,3 +22,5 @@ export __WORK_PLACE=/home/zhaohe/Space/git
 export GOPATH=~/hacking
 export PATH=$PATH:/usr/local/go/bin/
 export PATH=$PATH:$GOPATH/bin/
+export PATH=$PATH:/home/hcy/Ingenic/mips-gcc472-glibc216-64bit/bin/
+export PATH=$PATH:/home/hcy/he/depot_tools/

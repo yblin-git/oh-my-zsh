@@ -1,5 +1,5 @@
 
-TRASH_DIR=/home/zhaohe/.trash
+TRASH_DIR=~/.trash
 test -e $TRASH_DIR || mkdir $$TRASH_DIR
 
 for i in $*; do
