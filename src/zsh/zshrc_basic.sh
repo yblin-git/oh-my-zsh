@@ -9,8 +9,8 @@ export ZSH=$HOME/myConfig/src/zsh/oh-my-zsh
 # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 # ZSH_THEME="robbyrussell"
 # ZSH_THEME="af-magic"
-# ZSH_THEME="ys"
-ZSH_THEME="avit"
+ZSH_THEME="ys"
+# ZSH_THEME="avit"
 
 
 # Uncomment the following line to use case-sensitive completion.
