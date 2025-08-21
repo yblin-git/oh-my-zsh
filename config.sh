@@ -38,7 +38,7 @@ alias opendir='nautilus'
   alias setw='export __WORK_PLACE=`pwd`'
   alias sourcec='source ~/myConfig/config.sh'
   alias sshfs='sshfs -o sshfs_sync -o no_readahead -o allow_root  -o cache_timeout=5 -o transform_symlinks'
-  alias rm='my_rm.sh'
+#   alias rm='my_rm.sh'
 
  # Some more alias to avoid making mistakes:
  # alias rm='rm -i'
@@ -53,3 +53,11 @@ alias opendir='nautilus'
 #iterm2 ssh_rmote_download setting 用来实现iterm的ssh下载服务的
 
 # source $MyConfigPath/src/iterm2_intergration/iterm2_shell_integration.`basename $SHELL`
+
+#安装目录
+export JAVA_HOME=/home/yblin/.jdks/openjdk-15.0.2
+export PATH=$JAVA_HOME/bin:$PATH
+export CLASSPATH=.:$JAVA_HOME/lib/dt.jar:$JAVA_HOME/lib/tools.jar
+export GOROOT=/usr/local/go
+export GOPATH=$HOME/go
+export PATH=$PATH:$GOROOT/bin:$GOPATH/bin
